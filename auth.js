@@ -1,0 +1,1 @@
+function registerUser(){alert('Registered')} function login(){location='dashboard.html'}
